@@ -15,6 +15,6 @@
 
 [八题统一制作和归档规范](WORKFLOW.md)
 
-- [03 · 照片翻面](tasks/03-photo-reveal/task.md) · [完整素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-03-v1.0.0) · [SHA-256](tasks/03-photo-reveal/03-photo-reveal-complete.zip.sha256)
+- 03 · 照片翻面新版恢复原命题与评分，待作者耳验。旧工程音源版留作历史：[题面](tasks/03-photo-reveal/task.md) · [历史素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-03-v1.0.0) · [SHA-256](tasks/03-photo-reveal/03-photo-reveal-complete.zip.sha256)
 
-第 3 题包含无声定剪、三份视频和无损 WAV、两份旋律参考、四条关键编辑分轨及复验记录。
+历史包包含无声定剪、三份视频和无损 WAV、两份旋律参考、四条关键编辑分轨及复验记录。
