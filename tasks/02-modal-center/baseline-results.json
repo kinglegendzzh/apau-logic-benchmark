@@ -1,0 +1,14 @@
+{
+  "method": "固定低音基线直接读取 PCM24，可复跑",
+  "pitch_classes": {
+    "A": {
+      "full": 7,
+      "tail": 7
+    },
+    "B": {
+      "full": 4,
+      "tail": 7
+    }
+  },
+  "reference_center": "未冻结"
+}
