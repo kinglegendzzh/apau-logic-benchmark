@@ -18,3 +18,12 @@
 - 03 · 照片翻面新版恢复原命题与评分，待作者耳验。旧工程音源版留作历史：[题面](tasks/03-photo-reveal/task.md) · [历史素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-03-v1.0.0) · [SHA-256](tasks/03-photo-reveal/03-photo-reveal-complete.zip.sha256)
 
 历史包包含无声定剪、三份视频和无损 WAV、两份旋律参考、四条关键编辑分轨及复验记录。
+
+## 跨平台公开复测包
+
+以下为作答者下载入口。ZIP 可直接解压离线使用，REAPER 可选。官方评分程序与专家参考由验收方独立保管。
+
+- [01 游戏过门 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-01-v2.0.0-portable.2/01-game-transition-v2.0.0-portable.2-public.zip) · [跨平台题面](tasks/01-game-transition/portable-task.md)
+- [02 调式中心 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-02-v2.0.0-portable.2/02-modal-center-v2.0.0-portable.2-public.zip) · [跨平台题面](tasks/02-modal-center/portable-task.md)
+
+上方 v1.0.0 链接为历史制作归档。跨平台复测以本节下载入口为准。
