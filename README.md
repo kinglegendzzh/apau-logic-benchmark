@@ -14,3 +14,7 @@
 第 2 题完整素材包含《宏大叙事》完整源弹跳、A/B 及共同尾句 WAV、离线试听页、题面、原创阅读卡、Python 基线、基线实测与重建脚本。解压后打开 index.html 即可试听。
 
 [八题统一制作和归档规范](WORKFLOW.md)
+
+- [03 · 照片翻面](tasks/03-photo-reveal/task.md) · [完整素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-03-v1.0.0) · [SHA-256](tasks/03-photo-reveal/03-photo-reveal-complete.zip.sha256)
+
+第 3 题包含无声定剪、三份视频和无损 WAV、两份旋律参考、四条关键编辑分轨及复验记录。
