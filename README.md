@@ -4,4 +4,7 @@
 
 - [01 · 游戏过门](tasks/01-game-transition/task.md)
 
-素材按任务 ID 归档。游戏过门的作者试听包保留两条成品 WAV、五条可重建的编辑分轨及来源核查记录。确认再分发许可后，可为评审提供相应资产。原生编辑工程和该工程的原生弹跳单独存档。
+第 1 题完整素材包含原始 Logic 工程及其媒体、源 WAV、两条成品、五条分轨和重建脚本。解压即可试听 WAV，原工程可在 macOS 的 Logic Pro 中打开。
+
+- [GitHub Release 下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-01-v1.0.0)
+- [仓库内的 ZIP（Git LFS）](tasks/01-game-transition/01-game-transition-complete.zip) · [SHA-256](tasks/01-game-transition/01-game-transition-complete.zip.sha256)
