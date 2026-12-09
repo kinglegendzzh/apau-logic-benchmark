@@ -12,3 +12,5 @@
 - [02 · 调式中心](tasks/02-modal-center/task.md) · [完整素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-02-v1.0.0) · [SHA-256](tasks/02-modal-center/02-modal-center-complete.zip.sha256)
 
 第 2 题完整素材包含《宏大叙事》完整源弹跳、A/B 及共同尾句 WAV、离线试听页、题面、原创阅读卡、Python 基线、基线实测与重建脚本。解压后打开 index.html 即可试听。
+
+[八题统一制作和归档规范](WORKFLOW.md)
