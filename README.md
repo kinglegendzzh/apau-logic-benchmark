@@ -29,3 +29,4 @@
 上方 v1.0.0 链接为历史制作归档。跨平台复测以本节下载入口为准。
 - [03 照片翻面 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-03-v2.0.0-portable.2/03-photo-reveal-v2.0.0-portable.2-public.zip) · 原判据、重制音画与离线逐帧审片台
 - [04 落笔时转调 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-04-v2.0.0-portable.2/04-pen-modulation-v2.0.0-portable.2-public.zip) · 原题面、锁定旋律、返修 MIDI 与可选 REAPER 工程
+- [05 五席录音 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-05-v2.0.0-portable.2/05-five-seats-v2.0.0-portable.2-public.zip) · [题面](tasks/05-five-seats/portable-task.md) · 五席返修样机、两套映射与可选 REAPER 模板
