@@ -1,33 +1,26 @@
-# APAU · Logic Pro 专业音频评测
+# APAU · 专业音频评测
 
-本仓库用于归档基于 Logic Pro 的八道专业音频评测题。已获作者确认的任务逐题登记。作者审查、作答者输入、私有参考解各自独立管理。
+**[v3.0.0-rc.1　六题公开复测版](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/v3.0.0-rc.1)**　·　2026 年 12 月 16 日
 
-- [01 · 游戏过门](tasks/01-game-transition/task.md)
+从下表按题下载。每份 ZIP 都带可离线打开的试听页、完整题面、输入素材和核验脚本。序号链接打开题面，最后一列下载整包。
 
-第 1 题完整素材包含原始 Logic 工程及其媒体、源 WAV、两条成品、五条分轨和重建脚本。解压即可试听 WAV，原工程可在 macOS 的 Logic Pro 中打开。
+| 题面 | 类型 | 要解决的事 | 独立素材包 |
+| --- | --- | --- | --- |
+| [01 游戏过门](releases/v3.0.0-rc.1/01-game-transition/task.md) | 编辑 | 同一次警戒，三种撤销时机 | [下载 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/01-game-transition-v3.0.0-rc.1-public.zip) |
+| [02 调式中心](releases/v3.0.0-rc.1/02-modal-center/task.md) | 理解 | 同样的结尾，归宿音会变吗 | [下载 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/02-modal-center-v3.0.0-rc.1-public.zip) |
+| [03 照片翻面](releases/v3.0.0-rc.1/03-photo-reveal/task.md) | 理解 | 六版配乐的主题换手与画格定位 | [下载 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/03-photo-reveal-v3.0.0-rc.1-public.zip) |
+| [04 落笔时转调](releases/v3.0.0-rc.1/04-pen-modulation/task.md) | 编辑 | 两条方向相反的配乐路线 | [下载 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/04-pen-modulation-v3.0.0-rc.1-public.zip) |
+| [05 五席录音](releases/v3.0.0-rc.1/05-five-seats/task.md) | 编辑 | 听写还原、移调分谱与第 5 小节起播 | [下载 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/05-five-seats-v3.0.0-rc.1-public.zip) |
+| [06 六小节选材](releases/v3.0.0-rc.1/06-six-bar-slots/task.md) | 编辑 | 同底稿四选一，给领奏和低音留位置 | [下载 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/06-six-bar-slots-v3.0.0-rc.1-public.zip) |
 
-- [GitHub Release 下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-01-v1.0.0)
-- [仓库内的 ZIP（Git LFS）](tasks/01-game-transition/01-game-transition-complete.zip) · [SHA-256](tasks/01-game-transition/01-game-transition-complete.zip.sha256)
+## 离线开始
 
-- [02 · 调式中心](tasks/02-modal-center/task.md) · [完整素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-02-v1.0.0) · [SHA-256](tasks/02-modal-center/02-modal-center-complete.zip.sha256)
+1. 每题解压到独立空目录。使用 Python 3.12，在根目录运行 `python3 smoke.py` 校验文件。
+2. 用浏览器打开 `public/index.html` 试听。无界面环境直接读 `public/task.md` 与 `public/reading.md`。视频题另有 JPEG 帧序列和 WAV。
+3. 评测时只向作答者挂载本题的 `public/`，留出独立的输出目录。每题总分 100，达到 80 并满足题面全部核心条件才通过。评分器和参考记录由评审方单独保管。
 
-第 2 题完整素材包含《宏大叙事》完整源弹跳、A/B 及共同尾句 WAV、离线试听页、题面、原创阅读卡、Python 基线、基线实测与重建脚本。解压后打开 index.html 即可试听。
+[下载清单](releases/v3.0.0-rc.1/manifest.json)　·　[SHA-256](releases/v3.0.0-rc.1/SHA256SUMS)　·　[复测与归档](releases/v3.0.0-rc.1/README.md)
 
-[八题统一制作和归档规范](WORKFLOW.md)
+本轮从公开包重建，使用可再分发录音采样，不需要 Logic Pro、Wwise、付费插件或本机书库。第 2 题另有随机盲听入口，中心音标签待多人核对。此版供复测，不代表已通过独立模型验收。
 
-- 03 · 照片翻面新版恢复原命题与评分，待作者耳验。旧工程音源版留作历史：[题面](tasks/03-photo-reveal/task.md) · [历史素材下载](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-03-v1.0.0) · [SHA-256](tasks/03-photo-reveal/03-photo-reveal-complete.zip.sha256)
-
-历史包包含无声定剪、三份视频和无损 WAV、两份旋律参考、四条关键编辑分轨及复验记录。
-
-## 跨平台公开复测包
-
-以下为作答者下载入口。ZIP 可直接解压离线使用，REAPER 可选。官方评分程序与专家参考由验收方独立保管。
-
-- [01 游戏过门 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-01-v2.0.0-portable.2/01-game-transition-v2.0.0-portable.2-public.zip) · [跨平台题面](tasks/01-game-transition/portable-task.md)
-- [02 调式中心 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-02-v2.0.0-portable.2/02-modal-center-v2.0.0-portable.2-public.zip) · [跨平台题面](tasks/02-modal-center/portable-task.md)
-
-上方 v1.0.0 链接为历史制作归档。跨平台复测以本节下载入口为准。
-- [03 照片翻面 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-03-v2.0.0-portable.2/03-photo-reveal-v2.0.0-portable.2-public.zip) · 原判据、重制音画与离线逐帧审片台
-- [04 落笔时转调 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-04-v2.0.0-portable.2/04-pen-modulation-v2.0.0-portable.2-public.zip) · 原题面、锁定旋律、返修 MIDI 与可选 REAPER 工程
-- [05 五席录音 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-05-v2.0.0-portable.2/05-five-seats-v2.0.0-portable.2-public.zip) · [题面](tasks/05-five-seats/portable-task.md) · 五席返修样机、两套映射与可选 REAPER 模板
-- [06 六小节选材 · 公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-06-v1.0.0-rc2/06-six-bar-slots-v1.0.0-rc2-public.zip) · [题面与评审复用说明](tasks/06-six-bar-slots/README.md) · 六份候选、同底稿对照与可选 REAPER 模板
+仅供专业音频评测，不用于模型训练。详见包内 PROVENANCE.json 和第三方许可。历史制作档、旧版登记和旧试听保留原有版本。它们含制作示范等信息，不应加入作答环境。请以本页的固定版本链接为准，避免使用指向历史发布的 latest 入口。

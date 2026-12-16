@@ -1,1 +1,8 @@
 tasks/01-game-transition/01-game-transition-complete.zip filter=lfs diff=lfs merge=lfs -text
+
+# Keep historical production assets out of auto-generated source archives.
+/tasks/01-game-transition export-ignore
+/tasks/02-modal-center export-ignore
+/tasks/03-photo-reveal export-ignore
+/tasks/05-five-seats export-ignore
+/tasks/06-six-bar-slots export-ignore

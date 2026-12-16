@@ -1,0 +1,73 @@
+{
+  "version": "3.0.0-rc.1",
+  "scope": "candidate inputs only",
+  "evaluation_only": true,
+  "files": [
+    {
+      "id": "cancelable_pickup_portable",
+      "task": "01",
+      "name": "游戏过门",
+      "version": "3.0.0-rc.1",
+      "type": "编辑",
+      "file": "01-game-transition-v3.0.0-rc.1-public.zip",
+      "url": "https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/01-game-transition-v3.0.0-rc.1-public.zip",
+      "size": 29655539,
+      "sha256": "00d2b7382101b8452060a06b11393f67e4973cac2a06f0668030c7260ace0593"
+    },
+    {
+      "id": "modal_center_context_portable",
+      "task": "02",
+      "name": "调式中心",
+      "version": "3.0.0-rc.1",
+      "type": "理解",
+      "file": "02-modal-center-v3.0.0-rc.1-public.zip",
+      "url": "https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/02-modal-center-v3.0.0-rc.1-public.zip",
+      "size": 48802518,
+      "sha256": "054bf39f3da06303a0a8f26b57a7678629258d84b1f9ed8e134bb8f5ee39b945"
+    },
+    {
+      "id": "apau-03-portable",
+      "task": "03",
+      "name": "照片翻面",
+      "version": "3.0.0-rc.1",
+      "type": "理解",
+      "file": "03-photo-reveal-v3.0.0-rc.1-public.zip",
+      "url": "https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/03-photo-reveal-v3.0.0-rc.1-public.zip",
+      "size": 37151496,
+      "sha256": "76e785efb4a12c2c20b0a6b5875508d48d688740f62a08689a3d657565780298"
+    },
+    {
+      "id": "apau-04-portable",
+      "task": "04",
+      "name": "落笔时转调",
+      "version": "3.0.0-rc.1",
+      "type": "编辑",
+      "file": "04-pen-modulation-v3.0.0-rc.1-public.zip",
+      "url": "https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/04-pen-modulation-v3.0.0-rc.1-public.zip",
+      "size": 10709852,
+      "sha256": "011ef342721287e4365a771aebfb769312e38d75a0c94e222bfcd999ba0166d0"
+    },
+    {
+      "id": "five-seats-portable",
+      "task": "05",
+      "name": "五席录音",
+      "version": "3.0.0-rc.1",
+      "type": "编辑",
+      "file": "05-five-seats-v3.0.0-rc.1-public.zip",
+      "url": "https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/05-five-seats-v3.0.0-rc.1-public.zip",
+      "size": 7048793,
+      "sha256": "9d2d8bbba3449b85c370b3937ede83c72c05bd4bcc1e7b7fbe2f51dd8d0b8130"
+    },
+    {
+      "id": "six_bar_slots",
+      "task": "06",
+      "name": "六小节选材",
+      "version": "3.0.0-rc.1",
+      "type": "编辑",
+      "file": "06-six-bar-slots-v3.0.0-rc.1-public.zip",
+      "url": "https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/v3.0.0-rc.1/06-six-bar-slots-v3.0.0-rc.1-public.zip",
+      "size": 33288618,
+      "sha256": "af2627b4bc93339d343f73718a3ab2e84e5a363c68f5f6878f6edccbb332acfc"
+    }
+  ]
+}

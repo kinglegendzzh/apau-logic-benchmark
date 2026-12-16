@@ -1,3 +1,5 @@
+> 历史制作记录。请移步[当前复测入口](../../README.md)下载本轮候选包。
+
 # 06 六小节选材 · 跨平台复测
 
 [下载公开 ZIP](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-06-v1.0.0-rc2/06-six-bar-slots-v1.0.0-rc2-public.zip) · [完整题面](task.md) · [书本依据](reading-notes.md)

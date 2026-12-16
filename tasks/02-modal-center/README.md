@@ -1,3 +1,5 @@
+> 历史制作记录。请移步[当前复测入口](../../README.md)下载本轮候选包。
+
 # 调式中心｜同一句尾
 打开 index.html 直接听 WAV，或用任何 PCM 播放器打开 A.wav、B.wav 和 tail.wav。题面位于题面-Logic.md。需要复算时执行 python3 tracker.py，基线只用 Python 标准库，不下载依赖。
 
