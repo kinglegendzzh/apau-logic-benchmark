@@ -6,3 +6,6 @@ tasks/01-game-transition/01-game-transition-complete.zip filter=lfs diff=lfs mer
 /tasks/03-photo-reveal export-ignore
 /tasks/05-five-seats export-ignore
 /tasks/06-six-bar-slots export-ignore
+
+# Keep one set of candidate instructions per source archive.
+/releases/v3.0.0-rc.1 export-ignore
