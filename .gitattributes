@@ -9,3 +9,4 @@ tasks/01-game-transition/01-game-transition-complete.zip filter=lfs diff=lfs mer
 
 # Keep one set of candidate instructions per source archive.
 /releases/v3.0.0-rc.1 export-ignore
+/releases/v3.0.0-rc.2 export-ignore
