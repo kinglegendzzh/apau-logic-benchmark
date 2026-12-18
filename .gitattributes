@@ -11,3 +11,4 @@ tasks/01-game-transition/01-game-transition-complete.zip filter=lfs diff=lfs mer
 /releases/v3.0.0-rc.1 export-ignore
 /releases/v3.0.0-rc.2 export-ignore
 /releases/v3.0.0-rc.3 export-ignore
+/releases/v3.0.0-rc.4 export-ignore
