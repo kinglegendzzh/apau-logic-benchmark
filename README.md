@@ -1,5 +1,17 @@
 # APAU · 专业音频评测
 
+## 07　回声之间 · 十二次交接
+
+**[v5.0.0 基准版 · 全部附件](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/task-07-v5.0.0)**　·　[题面](releases/task-07-v5.0.0/task.md)　·　[验收报告](releases/task-07-v5.0.0/report.md)
+
+一题十二首，交初稿后临时换搭档。每位考生录两种意图，分别评估总混、双人合奏及返工改善。四份实考均未满足全部通过条件。脚本组双评 86.63 / 82.88，未达到高难卷目标。
+
+[首轮考生包](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-07-v5.0.0/candidate.zip) · [封存初稿后发返工包](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-07-v5.0.0/change.zip) · [评审包](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-07-v5.0.0/review-private.zip) · [评审看板](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/download/task-07-v5.0.0/dashboard.zip)
+
+评审包和看板含答案。考生端只挂载 drop/，锁卷后再加 revision/。Python 3.11 或 3.12 标准库可离线复演。特别致谢韩佳楠、刘政奇、HanskiJay 参与前期社区盲听及编配反馈。本轮由智能体独立试评。
+
+## 01–06　原有六题
+
 **[v3.0.0-rc.5　音频修订版](https://github.com/kinglegendzzh/apau-logic-benchmark/releases/tag/v3.0.0-rc.5)**　·　2026 年 12 月 18 日
 
 **02、03、04、06 使用 rc.5，01、05 沿用 rc.4。** 已有 rc.4 的评审只需更新四题的公开输入和同版评分档。

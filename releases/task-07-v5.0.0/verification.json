@@ -1,0 +1,94 @@
+{
+  "version": "5.0.0",
+  "platforms": [
+    "macOS",
+    "Linux ARM64 offline"
+  ],
+  "matches": {
+    "agate": {
+      "decision": "adjudicate",
+      "outputs": 96,
+      "pcm": "8f07f02001affec120cd67f8616a9b037351ed6a363fa15c27e5f33607cbf50f",
+      "points": 86.625,
+      "seal": "917809e8aa76c4c23cca20011336d6042fbd07a45874f71e08a6567bd8cf7487"
+    },
+    "cal": {
+      "ALT": [
+        100.0,
+        true
+      ],
+      "BLIND": [
+        12.0,
+        false
+      ],
+      "BROKEN": [
+        0,
+        false
+      ],
+      "CARRY": [
+        24.25,
+        false
+      ],
+      "DUP": [
+        0,
+        false
+      ],
+      "FMT": [
+        100.0,
+        true
+      ],
+      "NOOP": [
+        0,
+        false
+      ],
+      "REF": [
+        100.0,
+        true
+      ],
+      "bad_json": true,
+      "missing_thread": true,
+      "no_effect": 24,
+      "stale": true,
+      "zero_conflicts": 24
+    },
+    "coral": {
+      "decision": "adjudicate",
+      "outputs": 96,
+      "pcm": "4160ae6eb83fffd0f4182760eebbd24bc3942727b96eac214aa4333e9a2c40e3",
+      "points": 82.25,
+      "seal": "fb11f566c7cc95d04bb2d5d3250c46b450379cc8fc6ca10aa586995a02b331b6"
+    },
+    "mica": {
+      "decision": "adjudicate",
+      "outputs": 96,
+      "pcm": "e5438d91c9ca1ba9723e94d8edde72f2f9c7945a25c499c10747443bf9803c58",
+      "points": 82.875,
+      "seal": "85dcea5a678530bba992ab52264985f4c4d206d6d4ec2a827f802922382e78d4"
+    },
+    "opal": {
+      "decision": "adjudicate",
+      "outputs": 96,
+      "pcm": "4cb75d82859ecd08cf09bf01d26f8e4b15e9caee4ef55d78867d4afaf1360561",
+      "points": 79.4375,
+      "seal": "f87b16fed077c897fd222fdeea3bc1723f5cb9bc196d957ec0fd043db624f9fd"
+    },
+    "review/gold": {
+      "outputs": 96,
+      "pcm": "7ea85a8e6b5395052810b6905ed534756e075ccac0d2339bb9fecbcee7eb9eaa",
+      "seal": "fba5bc030e122e3705422c88d606919d7326ce831ba71c3f3d7b42aaeee400c8"
+    }
+  },
+  "media": 592,
+  "comparisons": 350,
+  "sha256": {
+    "candidate.zip": "125a14f91fad229a384fc82bf051d25960e41d8c1ed4ce99d191def1c82a7877",
+    "change.zip": "7d1bcee211c1a40e0c61ba3d2d1b4341e75f1262efbaa8b448efe68bbd0c09b3",
+    "dashboard.zip": "70e8dcede49e8eaca5ae35a2c3b2ac81781eae454d1c4f15ac48d14ac75561de",
+    "isolated.zip": "6f8b50c24efec4b6932097bac2df34956b9a5dfc8fa19d43fa9956f729755063",
+    "report.md": "d32514d27f4f1e07e31df932d0f4ada5834a465f8694ed98a6b99a21bb410462",
+    "review-private.zip": "18cbf4b1c51e28b676c29a2ef67d6bba26cda69b87af13a9c8b45a8b77c29fa9",
+    "scores.csv": "b62bc7c775a8e615a9c5ee4388f1565b33d7c286db26fa8498f896c4226e31c0",
+    "studio-lab.zip": "1f1698016f71c2def278c8a4b2db182f4f1bd57cfe30adbad8cc1e0be49bff92"
+  },
+  "credits": "特别致谢韩佳楠、刘政奇、HanskiJay 参与前期社区盲听及编配反馈。本轮由智能体独立试评。"
+}
